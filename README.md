@@ -10,6 +10,6 @@ Full-Stack Web Developer. Currently learning ML.
 # 📊 GitHub Stats:
 
 ![](https://streak-stats.demolab.com/?user=WDWaleed&theme=dark&hide_border=false)<br/>
-![WDWaleed's Language Stats](https://repo-language-stats.vercel.app/api/svg/WDWaleed/bar?theme=auto&langs_count=8)
+![WDWaleed's Language Stats](https://repo-language-stats.vercel.app/api/svg/WDWaleed/bar?theme=auto)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
